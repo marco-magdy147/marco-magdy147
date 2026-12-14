@@ -8,10 +8,10 @@ Python, C++, HTML, CSS, Ethical Hacking, Penetration Testing, Cybersecurity, Dat
 
 ## Featured Projects
 
-- [CyberShield](https://github.com/marco94-cyber/CyberShield_Owl) — Cybersecurity incident analysis using an OWL ontology and HermiT reasoning, with a Streamlit interface.
-- [NFA Minimization](https://github.com/marco94-cyber/NFA-Minimization) — Interactive web application for NFA simulation and bisimulation-based minimization.
-- [NavBot-3D](https://github.com/marco94-cyber/NavBot-3D) — AI warehouse multi-robot 3D simulator.
-- [Online Voting](https://github.com/marco94-cyber/Online-Voting) — Online voting system built with TypeScript.
+- [CyberShield](https://github.com/marco-magdy147/CyberShield_Owl) — Cybersecurity incident analysis using an OWL ontology and HermiT reasoning, with a Streamlit interface.
+- [NFA Minimization](https://github.com/marco-magdy147/NFA-Minimization) — Interactive web application for NFA simulation and bisimulation-based minimization.
+- [NavBot-3D](https://github.com/marco-magdy147/NavBot-3D) — AI warehouse multi-robot 3D simulator.
+- [Online Voting](https://github.com/marco-magdy147/Online-Voting) — Online voting system built with TypeScript.
 
 ## Connect
 
