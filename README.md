@@ -1,16 +1,18 @@
-## Hi there 👋
+# Marco Magdy
 
-<!--
-**marco94-cyber/marco94-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computers and Information Technology student at Innovation University, interested in cybersecurity, artificial intelligence, and software development.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, C++, HTML, CSS, Ethical Hacking, Penetration Testing, Cybersecurity, Data Visualization, Software Testing
+
+## Featured Projects
+
+- [CyberShield](https://github.com/marco94-cyber/CyberShield_Owl) — Cybersecurity incident analysis using an OWL ontology and HermiT reasoning, with a Streamlit interface.
+- [NFA Minimization](https://github.com/marco94-cyber/NFA-Minimization) — Interactive web application for NFA simulation and bisimulation-based minimization.
+- [NavBot-3D](https://github.com/marco94-cyber/NavBot-3D) — AI warehouse multi-robot 3D simulator.
+- [Online Voting](https://github.com/marco94-cyber/Online-Voting) — Online voting system built with TypeScript.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/marco-magdyy1407/)
